@@ -20,6 +20,14 @@ It is designed for reliability, minimal resource usage, and straightforward depl
 
 ## Quick Start
 
+> [!CAUTION]
+> Never upload your personal `config.json` to GitHub,
+> including to your own fork of this repository.
+> It may contain sensitive credentials.
+> If you have already done so, revoke all exposed
+> credentials immediately.
+> This happend repeatedly recently.
+
 ### Run with Docker Compose
 
 ```yaml
